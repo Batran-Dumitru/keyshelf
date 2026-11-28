@@ -1,0 +1,16 @@
+{
+  "name": "keyshelf",
+  "version": "1.0.0",
+  "description": "Tiny CLI to list, add and rotate the API keys you use across projects, stored in a 1Claw vault",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.9" },
+  "bin": { "keyshelf": "src/cli.js" },
+  "scripts": {
+    "test": "node --test test/shelf.test.js",
+    "smoke": "ONECLAW_SMOKE=1 node --env-file-if-exists=.env --test test/smoke.test.js"
+  },
+  "dependencies": {
+    "@1claw/sdk": "^0.63.6"
+  }
+}
